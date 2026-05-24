@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A fast browser-based hub for text tools, unit converters, calculators, PDF helpers, and SEO checks."
+    >
+    <title>Convertly Hub | Online Converter and Calculator Tools</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Convertly Hub home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>Convertly Hub</span>
+      </a>
+      <nav class="nav-tabs" aria-label="Tool categories">
+        <button class="nav-tab active" type="button" data-target="text">Text</button>
+        <button class="nav-tab" type="button" data-target="units">Units</button>
+        <button class="nav-tab" type="button" data-target="calc">Calculators</button>
+        <button class="nav-tab" type="button" data-target="pdf">PDF</button>
+        <button class="nav-tab" type="button" data-target="seo">SEO</button>
+      </nav>
+      <a class="pro-link" href="#pro">Pro</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="kicker">Browser tools for everyday work</p>
+          <h1 id="hero-title">Online converter and calculator hub</h1>
+          <p>
+            Fast text utilities, unit conversions, finance calculators, PDF file checks, and SEO previews in one no-login workspace.
+          </p>
+        </div>
+        <div class="hero-panel" aria-label="Live tool count">
+          <span class="panel-number" id="tool-count">9</span>
+          <span class="panel-label">ready-to-use tools</span>
+        </div>
+      </section>
+
+      <section class="tool-grid" aria-label="Tool workspace">
+        <aside class="sidebar" aria-label="Available tools">
+          <div class="search-shell">
+            <label for="tool-search">Search tools</label>
+            <input id="tool-search" type="search" placeholder="Search text, PDF, SEO...">
+          </div>
+          <div id="tool-list" class="tool-list"></div>
+        </aside>
+
+        <section class="workspace" aria-live="polite">
+          <div id="tool-view"></div>
+        </section>
+      </section>
+
+      <section id="pro" class="pro-band" aria-labelledby="pro-title">
+        <div>
+          <p class="kicker">Monetization path</p>
+          <h2 id="pro-title">Buy Pro to unlock premium tools</h2>
+          <p>Remove limits from AI Humanizer and PDF Inspector, hide ads, and get downloadable cheat sheets.</p>
+        </div>
+        <div class="pro-offer">
+          <strong>$9 one-time</strong>
+          <ul>
+            <li>Unlimited AI Humanizer use</li>
+            <li>Unlimited PDF Inspector use</li>
+            <li>No ads across all tools</li>
+            <li>Downloadable SEO and calculator cheat sheets</li>
+          </ul>
+          <button class="action-button" type="button">Buy Pro</button>
+        </div>
+      </section>
+    </main>
+
+    <template id="tool-card-template">
+      <button class="tool-item" type="button">
+        <span class="tool-icon" aria-hidden="true"></span>
+        <span>
+          <strong></strong>
+          <small></small>
+        </span>
+      </button>
+    </template>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
